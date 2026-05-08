@@ -4,4 +4,4 @@ https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
 #EXTINF:-1 group-title="Mecanica" tvg-logo="https://raw.githubusercontent.com/Primecraft1/iptv-prime/refs/heads/main/tg.jpg",Top Gear 2
 https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
 #EXTINF:-1 group-title="Cartoon" ,Nickelodeon
-http://127.0.0.1:57094/hls?url=https%3A%2F%2Fjmp2.uk%2Fplu-5d8d08395f39465da6fb3ec4.m3u8&token=b6568428-5b8f-4e29-a504-36c2cb5a49b3&ua=VLC%2F3.0.20%20LibVLC%2F3.0.20
+https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u
