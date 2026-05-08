@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 group-title="Mecanica" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScyT_JxyO-borpHTYdnySPVmJjiXEEdzgwhw&s",Top Gear
+#EXTINF:-1 group-title="Mecanica" tvg-logo="https://raw.githubusercontent.com/Primecraft1/iptv-prime/refs/heads/main/tg.jpg",Top Gear
 https://jmp2.uk/plu-636adc255bcf470007d6e0e2.m3u8
-#EXTINF:-1 group-title="Mecanica" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScyT_JxyO-borpHTYdnySPVmJjiXEEdzgwhw&s",Top Gear 2
+#EXTINF:-1 group-title="Mecanica" tvg-logo="https://raw.githubusercontent.com/Primecraft1/iptv-prime/refs/heads/main/tg.jpg",Top Gear 2
 https://aegis-cloudfront-1.tubi.video/33ccaca5-a666-4b28-8578-55a9ab9f06d5/playlist.m3u8
